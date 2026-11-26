@@ -357,7 +357,7 @@
             slajd.querySelectorAll('[data-przycisk]').forEach(function (przycisk) {
                 wpis.buttons.push({
                     label: napisyPola(pole(przycisk, 'label')),
-                    url: zKatalogu ? '' : pole(przycisk, 'url').value.trim(),
+                    url: zKatalogu ? {} : napisyPola(pole(przycisk, 'url')),
                     style: segment(pole(przycisk, 'style'))
                 });
             });

@@ -16,6 +16,7 @@ if (!defined('_PS_VERSION_')) {
 }
 
 use Configuration;
+use Language;
 use Quince\Engine\Settings\ConfigStore;
 
 /**
@@ -390,20 +391,58 @@ final class Slides
             }
 
             $napis = $this->i18n($przycisk['label'] ?? []);
-            $adres = self::adresLinku((string) ($przycisk['url'] ?? ''));
+            $adresy = $this->adresy($przycisk['url'] ?? []);
 
-            if ($napis === [] || ($adres === '' && $zrodlo !== self::SOURCE_PRODUCT)) {
+            if ($napis === [] || ($adresy === [] && $zrodlo !== self::SOURCE_PRODUCT)) {
                 continue;
             }
 
             $przyciski[] = [
                 'label' => $napis,
-                'url' => $adres,
+                'url' => $adresy,
                 'style' => $this->jednaZ($przycisk['style'] ?? '', self::BUTTON_STYLES, 'primary'),
             ];
         }
 
         return $przyciski;
+    }
+
+    /**
+     * Adresy przycisku w językach sklepu.
+     *
+     * Adres jest per język, bo strona marki czy kategorii ma w każdym języku
+     * inny adres: jeden wspólny prowadził z angielskiej strony na polską.
+     * Zapis sprzed tej zmiany trzyma jeden napis; rozkładamy go na wszystkie
+     * języki, żeby przycisk działał jak dotąd, dopóki sklep go nie zmieni.
+     *
+     * @param mixed $dane
+     *
+     * @return array<int,string>
+     */
+    private function adresy($dane): array
+    {
+        if (is_string($dane)) {
+            $wspolny = trim($dane);
+            $dane = [];
+
+            if ($wspolny !== '') {
+                foreach (Language::getIDs(false) as $jezyk) {
+                    $dane[(int) $jezyk] = $wspolny;
+                }
+            }
+        }
+
+        $adresy = [];
+
+        foreach ($this->i18n($dane) as $jezyk => $adres) {
+            $czysty = self::adresLinku($adres);
+
+            if ($czysty !== '') {
+                $adresy[$jezyk] = $czysty;
+            }
+        }
+
+        return $adresy;
     }
 
     /**

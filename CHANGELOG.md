@@ -4,6 +4,21 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.6] - 2026-11-26
+
+### Fixed
+
+- **Product slides**: the "Say it differently on this slide" switch was always off
+  when the screen opened, so saving again erased the slide's own heading, sentence,
+  price, photo and button addresses. The switch now starts on whenever the slide
+  has any of them.
+
+### Changed
+
+- **Buttons**: the button address is set separately for each language, so the
+  English page can link to English pages. An address saved before applies to every
+  language, so nothing changes until you edit it.
+
 ## [0.1.5] - 2026-11-16
 
 ### Changed

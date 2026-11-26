@@ -298,7 +298,18 @@
                            na przepisanie tego, co i tak jest w katalogu. #}
                         <div class="qc-uklad-pole" data-gdy-zrodlo="product"{{ slajd.source|default('text') == 'product' ? '' : ' hidden' }}>
                             <span class="qc-label">{{ 'Catalogue text'|trans }}</span>
-                            <span data-pole="override">{{ fields.toggle('', false, 'Say it differently on this slide'|trans) }}</span>
+                            {# Stan przełącznika wynika z zapisu: slajd z własnym
+                               nagłówkiem, zdaniem, ceną, zdjęciem albo adresem przycisku
+                               już coś nadpisuje. Wyłączony na sztywno kasował te pola
+                               przy następnym zapisie, bo skrypt nie wysyła pól ukrytych
+                               za wyłączonym przełącznikiem. #}
+                            {% set nadpisuje = slajd.title|default({})|length > 0
+                                or slajd.text|default({})|length > 0
+                                or slajd.price_now|default('') != ''
+                                or slajd.price_was|default('') != ''
+                                or slajd.media|default('') != ''
+                                or (slajd.buttons|default([])|filter(b => b.url|default('') is not empty)|length > 0) %}
+                            <span data-pole="override">{{ fields.toggle('', nadpisuje, 'Say it differently on this slide'|trans) }}</span>
                         </div>
                     </div>
 
@@ -456,10 +467,19 @@
         <div class="qc-uklad" style="margin:0;border:0;box-shadow:none;background:none;padding:var(--space-2)">
             <div data-pole="label">{{ fields.multilang('', 'Label'|trans, languages, przycisk.label|default({})) }}</div>
 
-            <div class="qc-uklad-pole" data-z-katalogu>
-                <span class="qc-label">{{ 'Address'|trans }}</span>
-                <input type="text" class="qc-field-base qc-focusable" data-pole="url"
-                       style="inline-size:240px" value="{{ przycisk.url|default('') }}" placeholder="https://">
+            {# Adres per język: strona marki czy kategorii ma w każdym języku
+               inny adres. Zapis sprzed tej zmiany (jeden napis) rozkłada się
+               na wszystkie języki. #}
+            {% set adresy = przycisk.url|default({}) %}
+            {% if adresy is not iterable %}
+                {% set wspolny = adresy %}
+                {% set adresy = {} %}
+                {% for jezyk in languages %}
+                    {% set adresy = adresy|merge({ (jezyk.id_lang): wspolny }) %}
+                {% endfor %}
+            {% endif %}
+            <div data-pole="url" data-z-katalogu>
+                {{ fields.multilang('', 'Address'|trans, languages, adresy, 'https://') }}
             </div>
 
             <div class="qc-uklad-pole">

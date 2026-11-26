@@ -34,7 +34,7 @@ class Quince_Slider extends Module
     {
         $this->name = 'quince_slider';
         $this->tab = 'front_office_features';
-        $this->version = '0.1.5';
+        $this->version = '0.1.6';
         $this->author = 'Quince Project';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = ['min' => '9.0.0', 'max' => '9.99.99'];
@@ -173,6 +173,7 @@ class Quince_Slider extends Module
 
             foreach ($slajd['buttons'] as $j => $przycisk) {
                 $slajdy[$i]['buttons'][$j]['label'] = Slides::text($przycisk['label'], $jezyk);
+                $slajdy[$i]['buttons'][$j]['url'] = Slides::text($przycisk['url'], $jezyk);
             }
 
             if (($slajd['background'] ?? '') === Slides::BG_VIDEO) {
