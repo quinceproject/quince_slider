@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="it-IT" datatype="plaintext" original="ModulesQuincesliderAdmin">
+    <body>
+
+      <!-- Moduł -->
+      <trans-unit id="quince.slider.name">
+        <source>Quince slider</source>
+        <target>Quince: slider</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.description">
+        <source>A band of slides for the top of the page: colour, gradient, photo or video.</source>
+        <target>Una fascia di slide per la parte alta della pagina: colore, sfumatura, foto o video.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.uninstall">
+        <source>Uninstall the module? The slides will be removed.</source>
+        <target>Disinstallare il modulo? Le slide verranno eliminate.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.nav">
+        <source>Slider</source>
+        <target>Slider</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Token di sicurezza non valido, riprova.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.saved">
+        <source>Settings saved.</source>
+        <target>Impostazioni salvate.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.save">
+        <source>Save changes</source>
+        <target>Salva le modifiche</target>
+      </trans-unit>
+
+      <!-- Opis slajdu w zwiniętym pasku (części łączone kropką) -->
+      <trans-unit id="quince.slider.sum.no_title">
+        <source>no heading</source>
+        <target>nessun titolo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.slide">
+        <source>Slide</source>
+        <target>Slide</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.claims">
+        <source>claims</source>
+        <target>slogan</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.buttons">
+        <source>buttons</source>
+        <target>pulsanti</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.video">
+        <source>video</source>
+        <target>video</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.photo">
+        <source>photo</source>
+        <target>foto</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.gradient">
+        <source>gradient</source>
+        <target>gradient</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.colour">
+        <source>colour</source>
+        <target>colore</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.panel">
+        <source>in a panel</source>
+        <target>in un riquadro</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.centred">
+        <source>centred</source>
+        <target>centrato</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.with_media">
+        <source>with a photo beside</source>
+        <target>con una foto accanto</target>
+      </trans-unit>
+
+      <!-- Ekran -->
+      <trans-unit id="quince.slider.intro">
+        <source>A slide has three things that do not depend on each other: a background, a content layout and the content itself. The band appears wherever the home page puts the slider hook.</source>
+        <target>Una slide ha tre elementi indipendenti tra loro: uno sfondo, un layout del contenuto e il contenuto stesso. La fascia compare ovunque la home page collochi l'hook dello slider.</target>
+      </trans-unit>
+
+      <!-- Karta: pas -->
+      <trans-unit id="quince.slider.band">
+        <source>The band</source>
+        <target>La fascia</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.height">
+        <source>Height</source>
+        <target>Altezza</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.width">
+        <source>Width</source>
+        <target>Larghezza</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.interval">
+        <source>Seconds per slide</source>
+        <target>Secondi per slide</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.interval_hint">
+        <source>Only matters when the band moves on its own.</source>
+        <target>Conta solo quando la fascia scorre da sola.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.autoplay">
+        <source>Moves on its own</source>
+        <target>Scorre da sola</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.arrows">
+        <source>Arrows</source>
+        <target>Frecce</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.dots">
+        <source>Dots</source>
+        <target>Punti</target>
+      </trans-unit>
+
+      <!-- Karta: slajdy -->
+      <trans-unit id="quince.slider.slides">
+        <source>Slides</source>
+        <target>Slide</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.add_slide">
+        <source>Add a slide</source>
+        <target>Aggiungi una slide</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.empty">
+        <source>No slides yet. The band stays hidden until you add one.</source>
+        <target>Ancora nessuna slide. La fascia resta nascosta finché non ne aggiungi una.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.drag">
+        <source>Drag to reorder</source>
+        <target>Trascina per riordinare</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.settings">
+        <source>Settings</source>
+        <target>Impostazioni</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.remove">
+        <source>Remove</source>
+        <target>Rimuovi</target>
+      </trans-unit>
+
+      <!-- Krok: tło -->
+      <trans-unit id="quince.slider.bg">
+        <source>Background</source>
+        <target>Sfondo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_desc">
+        <source>A colour, a gradient, a photo or a video. Each one has its own fields.</source>
+        <target>Un colore, una sfumatura, una foto o un video. Ognuno ha i propri campi.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_kind">
+        <source>Kind</source>
+        <target>Tipo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_colour">
+        <source>Colour</source>
+        <target>Colore</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_colour_hint">
+        <source>A step of the shop palette (neutral, primary, secondary, promo) from 1 to 12, or a hex code.</source>
+        <target>Un grado della tavolozza del negozio (neutral, primary, secondary, promo) da 1 a 12, oppure un codice esadecimale.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_from">
+        <source>From</source>
+        <target>Da</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_to">
+        <source>To</source>
+        <target>A</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_angle">
+        <source>Angle</source>
+        <target>Angolo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_photo">
+        <source>Photo</source>
+        <target>Foto</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_fade">
+        <source>Fade the edge</source>
+        <target>Sfuma il bordo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_video">
+        <source>Video address</source>
+        <target>Indirizzo del video</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_video_hint">
+        <source>A normal YouTube or Vimeo link. The shop turns it into a muted background video.</source>
+        <target>Un normale link di YouTube o Vimeo. Il negozio lo trasforma in un video di sfondo senza audio.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_poster">
+        <source>Still image</source>
+        <target>Immagine statica</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_poster_hint">
+        <source>Shown while the video loads.</source>
+        <target>Mostrata mentre il video si carica.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_veil">
+        <source>Veil</source>
+        <target>Velo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_shade">
+        <source>Darken the whole slide</source>
+        <target>Scurisci l'intera slide</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_shade_hint">
+        <source>For a photo that fights with the text.</source>
+        <target>Per una foto che contrasta con il testo.</target>
+      </trans-unit>
+
+      <!-- Krok: treść -->
+      <trans-unit id="quince.slider.content">
+        <source>Content</source>
+        <target>Contenuto</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.content_desc">
+        <source>A slide can promote a product from the catalogue or say something of its own.</source>
+        <target>Una slide può promuovere un prodotto del catalogo o dire qualcosa di proprio.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.content_from">
+        <source>Content from</source>
+        <target>Contenuto da</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.product_id">
+        <source>Product id</source>
+        <target>ID prodotto</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.product_hint">
+        <source>Name, sentence, price, photo and the button address come from the catalogue.</source>
+        <target>Nome, frase, prezzo, foto e indirizzo del pulsante provengono dal catalogo.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.catalogue_text">
+        <source>Catalogue text</source>
+        <target>Testo del catalogo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.override">
+        <source>Say it differently on this slide</source>
+        <target>Dillo in modo diverso in questa slide</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.overline">
+        <source>Overline</source>
+        <target>Occhiello</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.heading">
+        <source>Heading</source>
+        <target>Titolo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sentence">
+        <source>Sentence</source>
+        <target>Frase</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.price">
+        <source>Price</source>
+        <target>Prezzo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.price_before">
+        <source>Price before</source>
+        <target>Prezzo precedente</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.timer">
+        <source>Counts down to</source>
+        <target>Conto alla rovescia fino al</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.claims">
+        <source>Short claims</source>
+        <target>Slogan brevi</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.add_claim">
+        <source>Add a claim</source>
+        <target>Aggiungi uno slogan</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.buttons">
+        <source>Buttons</source>
+        <target>Pulsanti</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.add_button">
+        <source>Add a button</source>
+        <target>Aggiungi un pulsante</target>
+      </trans-unit>
+
+      <!-- Krok: układ -->
+      <trans-unit id="quince.slider.layout">
+        <source>Layout</source>
+        <target>Layout</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.layout_desc">
+        <source>Where the content sits and how it is aligned. Independent of the background.</source>
+        <target>Dove si trova il contenuto e come è allineato. Indipendente dallo sfondo.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.aligned">
+        <source>Aligned</source>
+        <target>Allineamento</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.text">
+        <source>Text</source>
+        <target>Testo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.light">
+        <source>Light, for a dark background</source>
+        <target>Chiaro, per uno sfondo scuro</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media">
+        <source>Photo beside the text</source>
+        <target>Foto accanto al testo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media_hint">
+        <source>Leave it empty and the text takes the whole slide.</source>
+        <target>Lascialo vuoto e il testo occupa l'intera slide.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media_share">
+        <source>Photo takes</source>
+        <target>La foto occupa</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media_share_hint">
+        <source>percent of the slide</source>
+        <target>percento della slide</target>
+      </trans-unit>
+
+      <!-- Przycisk na slajdzie -->
+      <trans-unit id="quince.slider.btn_label">
+        <source>Label</source>
+        <target>Etichetta</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.btn_address">
+        <source>Address</source>
+        <target>Indirizzo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.btn_style">
+        <source>Style</source>
+        <target>Stile</target>
+      </trans-unit>
+
+      <!-- Opcje wyboru z Settings/Slides.php: tłumaczone przez zmienną w szablonie. -->
+      <trans-unit id="quince.slider.opt.bg_gradient">
+        <source>Gradient</source>
+        <target>Gradient</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.bg_video">
+        <source>Video</source>
+        <target>Video</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_none">
+        <source>None</source>
+        <target>Nessuno</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_start">
+        <source>On the left</source>
+        <target>A sinistra</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_end">
+        <source>On the right</source>
+        <target>A destra</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_x">
+        <source>On both sides</source>
+        <target>Su entrambi i lati</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_bottom">
+        <source>At the bottom</source>
+        <target>In basso</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.layout_full">
+        <source>Across the slide</source>
+        <target>Su tutta la slide</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.layout_split">
+        <source>In a panel</source>
+        <target>In un riquadro</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.align_start">
+        <source>Left</source>
+        <target>A sinistra</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.align_center">
+        <source>Centred</source>
+        <target>Centrato</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.height_small">
+        <source>Low</source>
+        <target>Bassa</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.height_medium">
+        <source>Medium</source>
+        <target>Media</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.height_large">
+        <source>Tall</source>
+        <target>Alta</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.width_full">
+        <source>Full width</source>
+        <target>Larghezza piena</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.width_boxed">
+        <source>Page width</source>
+        <target>Larghezza della pagina</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.btn_primary">
+        <source>Filled</source>
+        <target>Pieno</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.btn_secondary">
+        <source>Outlined</source>
+        <target>Con contorno</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.btn_quiet">
+        <source>Plain</source>
+        <target>Semplice</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.source_text">
+        <source>Own text</source>
+        <target>Testo proprio</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.source_product">
+        <source>A product</source>
+        <target>Un prodotto</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

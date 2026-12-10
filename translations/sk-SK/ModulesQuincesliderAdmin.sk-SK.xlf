@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="sk-SK" datatype="plaintext" original="ModulesQuincesliderAdmin">
+    <body>
+
+      <!-- Moduł -->
+      <trans-unit id="quince.slider.name">
+        <source>Quince slider</source>
+        <target>Quince: slider</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.description">
+        <source>A band of slides for the top of the page: colour, gradient, photo or video.</source>
+        <target>Pás snímok pre hornú časť stránky: farba, prechod, fotografia alebo video.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.uninstall">
+        <source>Uninstall the module? The slides will be removed.</source>
+        <target>Odinštalovať modul? Snímky budú odstránené.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.nav">
+        <source>Slider</source>
+        <target>Slider</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Neplatný bezpečnostný token, skúste to znova.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.saved">
+        <source>Settings saved.</source>
+        <target>Nastavenia boli uložené.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.save">
+        <source>Save changes</source>
+        <target>Uložiť zmeny</target>
+      </trans-unit>
+
+      <!-- Opis slajdu w zwiniętym pasku (części łączone kropką) -->
+      <trans-unit id="quince.slider.sum.no_title">
+        <source>no heading</source>
+        <target>bez nadpisu</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.slide">
+        <source>Slide</source>
+        <target>Snímka</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.claims">
+        <source>claims</source>
+        <target>hlavné body</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.buttons">
+        <source>buttons</source>
+        <target>tlačidlá</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.video">
+        <source>video</source>
+        <target>video</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.photo">
+        <source>photo</source>
+        <target>fotografia</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.gradient">
+        <source>gradient</source>
+        <target>gradient</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.colour">
+        <source>colour</source>
+        <target>farba</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.panel">
+        <source>in a panel</source>
+        <target>v paneli</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.centred">
+        <source>centred</source>
+        <target>na stred</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.with_media">
+        <source>with a photo beside</source>
+        <target>s fotografiou vedľa</target>
+      </trans-unit>
+
+      <!-- Ekran -->
+      <trans-unit id="quince.slider.intro">
+        <source>A slide has three things that do not depend on each other: a background, a content layout and the content itself. The band appears wherever the home page puts the slider hook.</source>
+        <target>Snímka má tri veci, ktoré na sebe nezávisia: pozadie, rozloženie obsahu a samotný obsah. Pás sa zobrazí všade, kde domovská stránka umiestni hook slidera.</target>
+      </trans-unit>
+
+      <!-- Karta: pas -->
+      <trans-unit id="quince.slider.band">
+        <source>The band</source>
+        <target>Pás</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.height">
+        <source>Height</source>
+        <target>Výška</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.width">
+        <source>Width</source>
+        <target>Šírka</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.interval">
+        <source>Seconds per slide</source>
+        <target>Sekundy na snímku</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.interval_hint">
+        <source>Only matters when the band moves on its own.</source>
+        <target>Má význam, iba keď sa pás posúva sám.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.autoplay">
+        <source>Moves on its own</source>
+        <target>Posúva sa sám</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.arrows">
+        <source>Arrows</source>
+        <target>Šípky</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.dots">
+        <source>Dots</source>
+        <target>Bodky</target>
+      </trans-unit>
+
+      <!-- Karta: slajdy -->
+      <trans-unit id="quince.slider.slides">
+        <source>Slides</source>
+        <target>Snímky</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.add_slide">
+        <source>Add a slide</source>
+        <target>Pridať snímku</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.empty">
+        <source>No slides yet. The band stays hidden until you add one.</source>
+        <target>Zatiaľ žiadne snímky. Pás zostane skrytý, kým nejakú nepridáte.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.drag">
+        <source>Drag to reorder</source>
+        <target>Potiahnutím zmeníte poradie</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.settings">
+        <source>Settings</source>
+        <target>Nastavenia</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.remove">
+        <source>Remove</source>
+        <target>Odstrániť</target>
+      </trans-unit>
+
+      <!-- Krok: tło -->
+      <trans-unit id="quince.slider.bg">
+        <source>Background</source>
+        <target>Pozadie</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_desc">
+        <source>A colour, a gradient, a photo or a video. Each one has its own fields.</source>
+        <target>Farba, prechod, fotografia alebo video. Každé má vlastné polia.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_kind">
+        <source>Kind</source>
+        <target>Druh</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_colour">
+        <source>Colour</source>
+        <target>Farba</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_colour_hint">
+        <source>A step of the shop palette (neutral, primary, secondary, promo) from 1 to 12, or a hex code.</source>
+        <target>Odtieň z palety obchodu (neutral, primary, secondary, promo) od 1 do 12 alebo hexadecimálny kód.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_from">
+        <source>From</source>
+        <target>Od</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_to">
+        <source>To</source>
+        <target>Do</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_angle">
+        <source>Angle</source>
+        <target>Uhol</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_photo">
+        <source>Photo</source>
+        <target>Fotografia</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_fade">
+        <source>Fade the edge</source>
+        <target>Stmaviť okraj</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_video">
+        <source>Video address</source>
+        <target>Adresa videa</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_video_hint">
+        <source>A normal YouTube or Vimeo link. The shop turns it into a muted background video.</source>
+        <target>Bežný odkaz na YouTube alebo Vimeo. Obchod z neho urobí stlmené video na pozadí.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_poster">
+        <source>Still image</source>
+        <target>Statický obrázok</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_poster_hint">
+        <source>Shown while the video loads.</source>
+        <target>Zobrazuje sa, kým sa video načítava.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_veil">
+        <source>Veil</source>
+        <target>Závoj</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_shade">
+        <source>Darken the whole slide</source>
+        <target>Stmaviť celú snímku</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_shade_hint">
+        <source>For a photo that fights with the text.</source>
+        <target>Pre fotografiu, ktorá bojuje s textom.</target>
+      </trans-unit>
+
+      <!-- Krok: treść -->
+      <trans-unit id="quince.slider.content">
+        <source>Content</source>
+        <target>Obsah</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.content_desc">
+        <source>A slide can promote a product from the catalogue or say something of its own.</source>
+        <target>Snímka môže propagovať produkt z katalógu alebo povedať niečo vlastné.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.content_from">
+        <source>Content from</source>
+        <target>Obsah z</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.product_id">
+        <source>Product id</source>
+        <target>ID produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.product_hint">
+        <source>Name, sentence, price, photo and the button address come from the catalogue.</source>
+        <target>Názov, veta, cena, fotografia a adresa tlačidla sa preberú z katalógu.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.catalogue_text">
+        <source>Catalogue text</source>
+        <target>Text z katalógu</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.override">
+        <source>Say it differently on this slide</source>
+        <target>Povedať to na tejto snímke inak</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.overline">
+        <source>Overline</source>
+        <target>Text nad nadpisom</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.heading">
+        <source>Heading</source>
+        <target>Nadpis</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sentence">
+        <source>Sentence</source>
+        <target>Veta</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.price">
+        <source>Price</source>
+        <target>Cena</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.price_before">
+        <source>Price before</source>
+        <target>Pôvodná cena</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.timer">
+        <source>Counts down to</source>
+        <target>Odpočítava do</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.claims">
+        <source>Short claims</source>
+        <target>Krátke hlavné body</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.add_claim">
+        <source>Add a claim</source>
+        <target>Pridať bod</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.buttons">
+        <source>Buttons</source>
+        <target>Tlačidlá</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.add_button">
+        <source>Add a button</source>
+        <target>Pridať tlačidlo</target>
+      </trans-unit>
+
+      <!-- Krok: układ -->
+      <trans-unit id="quince.slider.layout">
+        <source>Layout</source>
+        <target>Rozloženie</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.layout_desc">
+        <source>Where the content sits and how it is aligned. Independent of the background.</source>
+        <target>Kde je obsah umiestnený a ako je zarovnaný. Nezávisí od pozadia.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.aligned">
+        <source>Aligned</source>
+        <target>Zarovnanie</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.text">
+        <source>Text</source>
+        <target>Text</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.light">
+        <source>Light, for a dark background</source>
+        <target>Svetlý, pre tmavé pozadie</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media">
+        <source>Photo beside the text</source>
+        <target>Fotografia vedľa textu</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media_hint">
+        <source>Leave it empty and the text takes the whole slide.</source>
+        <target>Ak ju necháte prázdnu, text zaberie celú snímku.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media_share">
+        <source>Photo takes</source>
+        <target>Fotografia zaberá</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media_share_hint">
+        <source>percent of the slide</source>
+        <target>percent snímky</target>
+      </trans-unit>
+
+      <!-- Przycisk na slajdzie -->
+      <trans-unit id="quince.slider.btn_label">
+        <source>Label</source>
+        <target>Popis</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.btn_address">
+        <source>Address</source>
+        <target>Adresa</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.btn_style">
+        <source>Style</source>
+        <target>Štýl</target>
+      </trans-unit>
+
+      <!-- Opcje wyboru z Settings/Slides.php: tłumaczone przez zmienną w szablonie. -->
+      <trans-unit id="quince.slider.opt.bg_gradient">
+        <source>Gradient</source>
+        <target>Gradient</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.bg_video">
+        <source>Video</source>
+        <target>Video</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_none">
+        <source>None</source>
+        <target>Žiadne</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_start">
+        <source>On the left</source>
+        <target>Vľavo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_end">
+        <source>On the right</source>
+        <target>Vpravo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_x">
+        <source>On both sides</source>
+        <target>Na oboch stranách</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_bottom">
+        <source>At the bottom</source>
+        <target>Dole</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.layout_full">
+        <source>Across the slide</source>
+        <target>Cez celú snímku</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.layout_split">
+        <source>In a panel</source>
+        <target>V paneli</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.align_start">
+        <source>Left</source>
+        <target>Vľavo</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.align_center">
+        <source>Centred</source>
+        <target>Na stred</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.height_small">
+        <source>Low</source>
+        <target>Nízka</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.height_medium">
+        <source>Medium</source>
+        <target>Stredná</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.height_large">
+        <source>Tall</source>
+        <target>Vysoká</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.width_full">
+        <source>Full width</source>
+        <target>Celá šírka</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.width_boxed">
+        <source>Page width</source>
+        <target>Šírka stránky</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.btn_primary">
+        <source>Filled</source>
+        <target>Vyplnené</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.btn_secondary">
+        <source>Outlined</source>
+        <target>Obrysové</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.btn_quiet">
+        <source>Plain</source>
+        <target>Jednoduché</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.source_text">
+        <source>Own text</source>
+        <target>Vlastný text</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.source_product">
+        <source>A product</source>
+        <target>Produkt</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
