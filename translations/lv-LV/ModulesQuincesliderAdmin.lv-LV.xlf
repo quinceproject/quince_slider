@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lv-LV" datatype="plaintext" original="ModulesQuincesliderAdmin">
+    <body>
+
+      <!-- Moduł -->
+      <trans-unit id="quince.slider.name">
+        <source>Quince slider</source>
+        <target>Quince slīdnis</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.description">
+        <source>A band of slides for the top of the page: colour, gradient, photo or video.</source>
+        <target>Slaidu josla lapas augšdaļai: krāsa, krāsu pāreja, fotogrāfija vai video.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.uninstall">
+        <source>Uninstall the module? The slides will be removed.</source>
+        <target>Atinstalēt moduli? Slaidi tiks dzēsti.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.nav">
+        <source>Slider</source>
+        <target>Slider</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Nederīgs drošības marķieris, lūdzu, mēģiniet vēlreiz.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.saved">
+        <source>Settings saved.</source>
+        <target>Iestatījumi saglabāti.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.save">
+        <source>Save changes</source>
+        <target>Saglabāt izmaiņas</target>
+      </trans-unit>
+
+      <!-- Opis slajdu w zwiniętym pasku (części łączone kropką) -->
+      <trans-unit id="quince.slider.sum.no_title">
+        <source>no heading</source>
+        <target>bez virsraksta</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.slide">
+        <source>Slide</source>
+        <target>Slaids</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.claims">
+        <source>claims</source>
+        <target>saukļi</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.buttons">
+        <source>buttons</source>
+        <target>pogas</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.video">
+        <source>video</source>
+        <target>video</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.photo">
+        <source>photo</source>
+        <target>fotogrāfija</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.gradient">
+        <source>gradient</source>
+        <target>gradient</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.colour">
+        <source>colour</source>
+        <target>krāsa</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.panel">
+        <source>in a panel</source>
+        <target>panelī</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.centred">
+        <source>centred</source>
+        <target>centrēts</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sum.with_media">
+        <source>with a photo beside</source>
+        <target>ar fotogrāfiju blakus</target>
+      </trans-unit>
+
+      <!-- Ekran -->
+      <trans-unit id="quince.slider.intro">
+        <source>A slide has three things that do not depend on each other: a background, a content layout and the content itself. The band appears wherever the home page puts the slider hook.</source>
+        <target>Slaidam ir trīs savstarpēji neatkarīgas lietas: fons, satura izkārtojums un pats saturs. Josla parādās visur, kur sākumlapa ievieto slīdņa āķi.</target>
+      </trans-unit>
+
+      <!-- Karta: pas -->
+      <trans-unit id="quince.slider.band">
+        <source>The band</source>
+        <target>Josla</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.height">
+        <source>Height</source>
+        <target>Augstums</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.width">
+        <source>Width</source>
+        <target>Platums</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.interval">
+        <source>Seconds per slide</source>
+        <target>Sekundes vienam slaidam</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.interval_hint">
+        <source>Only matters when the band moves on its own.</source>
+        <target>Nozīme ir tikai tad, ja josla pārslīd pati.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.autoplay">
+        <source>Moves on its own</source>
+        <target>Pārslīd pati</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.arrows">
+        <source>Arrows</source>
+        <target>Bultiņas</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.dots">
+        <source>Dots</source>
+        <target>Punkti</target>
+      </trans-unit>
+
+      <!-- Karta: slajdy -->
+      <trans-unit id="quince.slider.slides">
+        <source>Slides</source>
+        <target>Slaidi</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.add_slide">
+        <source>Add a slide</source>
+        <target>Pievienot slaidu</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.empty">
+        <source>No slides yet. The band stays hidden until you add one.</source>
+        <target>Vēl nav slaidu. Josla paliek paslēpta, līdz pievienosiet vismaz vienu.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.drag">
+        <source>Drag to reorder</source>
+        <target>Velciet, lai mainītu secību</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.settings">
+        <source>Settings</source>
+        <target>Iestatījumi</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.remove">
+        <source>Remove</source>
+        <target>Noņemt</target>
+      </trans-unit>
+
+      <!-- Krok: tło -->
+      <trans-unit id="quince.slider.bg">
+        <source>Background</source>
+        <target>Fons</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_desc">
+        <source>A colour, a gradient, a photo or a video. Each one has its own fields.</source>
+        <target>Krāsa, krāsu pāreja, fotogrāfija vai video. Katram ir savi lauki.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_kind">
+        <source>Kind</source>
+        <target>Veids</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_colour">
+        <source>Colour</source>
+        <target>Krāsa</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_colour_hint">
+        <source>A step of the shop palette (neutral, primary, secondary, promo) from 1 to 12, or a hex code.</source>
+        <target>Veikala paletes tonis (neutral, primary, secondary, promo) no 1 līdz 12 vai hex kods.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_from">
+        <source>From</source>
+        <target>No</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_to">
+        <source>To</source>
+        <target>Līdz</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_angle">
+        <source>Angle</source>
+        <target>Leņķis</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_photo">
+        <source>Photo</source>
+        <target>Fotogrāfija</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_fade">
+        <source>Fade the edge</source>
+        <target>Malas izbalināšana</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_video">
+        <source>Video address</source>
+        <target>Video adrese</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_video_hint">
+        <source>A normal YouTube or Vimeo link. The shop turns it into a muted background video.</source>
+        <target>Parasta YouTube vai Vimeo saite. Veikals to pārvērš par fona video bez skaņas.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_poster">
+        <source>Still image</source>
+        <target>Aizstājējattēls</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_poster_hint">
+        <source>Shown while the video loads.</source>
+        <target>Redzams, kamēr video ielādējas.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_veil">
+        <source>Veil</source>
+        <target>Aptumšojums</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_shade">
+        <source>Darken the whole slide</source>
+        <target>Aptumšot visu slaidu</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.bg_shade_hint">
+        <source>For a photo that fights with the text.</source>
+        <target>Fotogrāfijai, kas konkurē ar tekstu.</target>
+      </trans-unit>
+
+      <!-- Krok: treść -->
+      <trans-unit id="quince.slider.content">
+        <source>Content</source>
+        <target>Saturs</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.content_desc">
+        <source>A slide can promote a product from the catalogue or say something of its own.</source>
+        <target>Slaids var reklamēt produktu no kataloga vai pateikt kaut ko savu.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.content_from">
+        <source>Content from</source>
+        <target>Saturs no</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.product_id">
+        <source>Product id</source>
+        <target>Produkta ID</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.product_hint">
+        <source>Name, sentence, price, photo and the button address come from the catalogue.</source>
+        <target>Nosaukums, teikums, cena, fotogrāfija un pogas adrese tiek ņemti no kataloga.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.catalogue_text">
+        <source>Catalogue text</source>
+        <target>Teksts no kataloga</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.override">
+        <source>Say it differently on this slide</source>
+        <target>Šajā slaidā formulēt citādi</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.overline">
+        <source>Overline</source>
+        <target>Virsvirsraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.heading">
+        <source>Heading</source>
+        <target>Virsraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.sentence">
+        <source>Sentence</source>
+        <target>Teikums</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.price">
+        <source>Price</source>
+        <target>Cena</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.price_before">
+        <source>Price before</source>
+        <target>Cena pirms atlaides</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.timer">
+        <source>Counts down to</source>
+        <target>Atskaita līdz</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.claims">
+        <source>Short claims</source>
+        <target>Īsi saukļi</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.add_claim">
+        <source>Add a claim</source>
+        <target>Pievienot saukli</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.buttons">
+        <source>Buttons</source>
+        <target>Pogas</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.add_button">
+        <source>Add a button</source>
+        <target>Pievienot pogu</target>
+      </trans-unit>
+
+      <!-- Krok: układ -->
+      <trans-unit id="quince.slider.layout">
+        <source>Layout</source>
+        <target>Izkārtojums</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.layout_desc">
+        <source>Where the content sits and how it is aligned. Independent of the background.</source>
+        <target>Kur atrodas saturs un kā tas ir izlīdzināts. Neatkarīgi no fona.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.aligned">
+        <source>Aligned</source>
+        <target>Izlīdzinājums</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.text">
+        <source>Text</source>
+        <target>Teksts</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.light">
+        <source>Light, for a dark background</source>
+        <target>Gaišs, tumšam fonam</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media">
+        <source>Photo beside the text</source>
+        <target>Fotogrāfija blakus tekstam</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media_hint">
+        <source>Leave it empty and the text takes the whole slide.</source>
+        <target>Atstājiet tukšu, un teksts aizņems visu slaidu.</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media_share">
+        <source>Photo takes</source>
+        <target>Fotogrāfija aizņem</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.media_share_hint">
+        <source>percent of the slide</source>
+        <target>procentus no slaida</target>
+      </trans-unit>
+
+      <!-- Przycisk na slajdzie -->
+      <trans-unit id="quince.slider.btn_label">
+        <source>Label</source>
+        <target>Uzraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.btn_address">
+        <source>Address</source>
+        <target>Adrese</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.btn_style">
+        <source>Style</source>
+        <target>Stils</target>
+      </trans-unit>
+
+      <!-- Opcje wyboru z Settings/Slides.php: tłumaczone przez zmienną w szablonie. -->
+      <trans-unit id="quince.slider.opt.bg_gradient">
+        <source>Gradient</source>
+        <target>Gradient</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.bg_video">
+        <source>Video</source>
+        <target>Video</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_none">
+        <source>None</source>
+        <target>Nav</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_start">
+        <source>On the left</source>
+        <target>Kreisajā pusē</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_end">
+        <source>On the right</source>
+        <target>Labajā pusē</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_x">
+        <source>On both sides</source>
+        <target>Abās pusēs</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.fade_bottom">
+        <source>At the bottom</source>
+        <target>Apakšā</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.layout_full">
+        <source>Across the slide</source>
+        <target>Pa visu slaidu</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.layout_split">
+        <source>In a panel</source>
+        <target>Panelī</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.align_start">
+        <source>Left</source>
+        <target>Pa kreisi</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.align_center">
+        <source>Centred</source>
+        <target>Centrēti</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.height_small">
+        <source>Low</source>
+        <target>Zems</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.height_medium">
+        <source>Medium</source>
+        <target>Vidējs</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.height_large">
+        <source>Tall</source>
+        <target>Augsts</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.width_full">
+        <source>Full width</source>
+        <target>Pilns platums</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.width_boxed">
+        <source>Page width</source>
+        <target>Lapas platums</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.btn_primary">
+        <source>Filled</source>
+        <target>Aizpildīta</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.btn_secondary">
+        <source>Outlined</source>
+        <target>Ar kontūru</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.btn_quiet">
+        <source>Plain</source>
+        <target>Vienkārša</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.source_text">
+        <source>Own text</source>
+        <target>Savs teksts</target>
+      </trans-unit>
+      <trans-unit id="quince.slider.opt.source_product">
+        <source>A product</source>
+        <target>Produkts</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

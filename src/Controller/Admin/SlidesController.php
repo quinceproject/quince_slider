@@ -41,7 +41,7 @@ class SlidesController extends QuinceController
     public function indexAction(): Response
     {
         return $this->renderPanel('@Modules/quince_slider/views/templates/admin/slides.html.twig', [
-            'layoutTitle' => 'Slider',
+            'layoutTitle' => $this->trans('Slider', 'Modules.Quinceslider.Admin'),
             'layoutTitleDomain' => 'Modules.Quinceslider.Admin',
             'quinceRoute' => 'quince_slider',
 
